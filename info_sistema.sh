@@ -13,3 +13,11 @@ whoami
 echo
 echo "Fecha y hora actual:"
 date
+
+echo
+echo "Sistema operativo:"
+uname -a
+
+echo
+echo "Tiempo encendido del sistema:"
+uptime
